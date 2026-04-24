@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Cafe</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    color: white;
+    background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+nav {
+    background: rgba(0,0,0,0.8);
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    background: rgba(0,0,0,0.6);
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    animation: fadeIn 1s ease-in;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.1);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Button */
+.btn {
+    background: orange;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: red;
+}
+
+/* Gallery */
+.gallery img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Form */
+form {
+    text-align: center;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#order">Order</a>
+</nav>
+
+<section id="home">
+<h1>☕ My Cafe</h1>
+<p>Welcome to the best cafe in town!</p>
+<button class="btn" onclick="alert('Welcome to My Cafe!')">Explore Menu</button>
+</section>
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+<h3>Coffee</h3>
+<p>₹100</p>
+<button class="btn">Order</button>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1559622214-5c1f1c1d8b1f">
+<h3>Tea</h3>
+<p>₹50</p>
+<button class="btn">Order</button>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1604908812832-7c4c6d3f6d74">
+<h3>Sandwich</h3>
+<p>₹120</p>
+<button class="btn">Order</button>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1599785209707-28c8d9d4b1b6">
+<h3>Cake</h3>
+<p>₹150</p>
+<button class="btn">Order</button>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We provide fresh, hygienic and tasty food with a cozy environment.</p>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+<img src="https://images.unsplash.com/photo-1559622214-5c1f1c1d8b1f">
+</div>
+</section>
+
+<!-- ORDER FORM -->
+<section id="order">
+<h2>Order Now</h2>
+
+<form onsubmit="return submitForm()">
+
+<input type="text" placeholder="Your Name" required><br>
+
+<select required>
+<option value="">Select Item</option>
+<option>Coffee</option>
+<option>Tea</option>
+<option>Sandwich</option>
+<option>Cake</option>
+</select><br>
+
+<input type="number" placeholder="Quantity" required><br>
+
+<button class="btn" type="submit">Place Order</button>
+
+</form>
+
+</section>
+
+<script>
+function submitForm() {
+    alert("Order Placed Successfully!");
+    return false;
+}
+</script>
+
+</body>
+</html>
